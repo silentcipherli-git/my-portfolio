@@ -42,7 +42,10 @@ startTimer();
     b_title: "Дизайн сайту пекарні<br>Мій перший дизайнерський проєкт.",
     b_text: "Створила дизайн сайту пекарні в теплій, затишній стилістиці. Основний акцент — великі картки товарів із реальними фотографіями (не згенерованими ШІ), помітними цінами та зручним переглядом продукції.",
     b_skills: "<strong>Навички:</strong> кольорова палітра, дизайн карток товарів, типографіка, візуальна ієрархія та презентація продукції.",
-    skills_title: "Мої навички", hint: "Потягни, щоб обертати"
+    skills_title: "Мої навички", hint: "Потягни, щоб обертати",
+    d_title: "UX-дослідження: Deutsche Bahn<br>Customer Journey Map і вайрфрейми",
+    d_text: "Самостійний UX-кейс про досвід пасажирів Deutsche Bahn. Визначила цільового користувача та проблемні сценарії, провела UX-дослідження й створила Customer Journey Map, щоб знайти больові точки. На основі висновків сформулювала UX-гіпотези та створила повністю кольорові вайрфрейми, бо колір відіграє ключову роль у тому, як інтерфейс передає інформацію. Це концептуальний проєкт, не пов’язаний з Deutsche Bahn.",
+    d_skills: "<strong>Навички:</strong> UX-дослідження, Customer Journey Map, формулювання гіпотез, вайрфрейми, візуальна ієрархія."
   },
   en: {
     home: "Home", portfolio: "Portfolio", skills: "Skills", about: "About me", contacts: "Contact",
@@ -56,7 +59,10 @@ startTimer();
     b_title: "Bakery website design<br>My first design project.",
     b_text: "I designed a website for a bakery in a warm, cozy style. The main focus is large product cards with real photos (not AI-generated), clear prices and easy product browsing.",
     b_skills: "<strong>Skills:</strong> color palette, product card design, typography, visual hierarchy and product presentation.",
-    skills_title: "My skills", hint: "Drag to rotate"
+    skills_title: "My skills", hint: "Drag to rotate",
+    d_title: "UX research: Deutsche Bahn<br>Customer Journey Map and wireframes",
+    d_text: "A self-initiated UX case study on the Deutsche Bahn passenger experience. I defined the target user and key problem scenarios, carried out UX research and built a Customer Journey Map to find pain points. Based on these insights I formulated UX hypotheses and designed fully coloured wireframes, because colour plays a key role in how an interface communicates information. This is a concept project, not affiliated with Deutsche Bahn.",
+    d_skills: "<strong>Skills:</strong> UX research, Customer Journey Mapping, hypothesis formulation, wireframing, visual hierarchy."
   },
   de: {
     home: "Startseite", portfolio: "Portfolio", skills: "Fähigkeiten", about: "Über mich", contacts: "Kontakt",
@@ -70,7 +76,10 @@ startTimer();
     b_title: "Webdesign für eine Bäckerei<br>Mein erstes Designprojekt.",
     b_text: "Ich habe das Design einer Bäckerei-Website in warmer, gemütlicher Optik gestaltet. Der Schwerpunkt liegt auf großen Produktkarten mit echten Fotos (nicht KI-generiert), gut sichtbaren Preisen und einer übersichtlichen Produktansicht.",
     b_skills: "<strong>Fähigkeiten:</strong> Farbpalette, Gestaltung von Produktkarten, Typografie, visuelle Hierarchie und Produktpräsentation.",
-    skills_title: "Meine Fähigkeiten", hint: "Zum Drehen ziehen"
+    skills_title: "Meine Fähigkeiten", hint: "Zum Drehen ziehen",
+    d_title: "UX-Recherche: Deutsche Bahn<br>Customer Journey Map und Wireframes",
+    d_text: "Eine eigeninitiierte UX-Fallstudie zur Fahrgasterfahrung bei der Deutschen Bahn. Ich habe die Zielgruppe und zentrale Problemszenarien definiert, UX-Recherche betrieben und eine Customer Journey Map erstellt, um Schmerzpunkte zu finden. Darauf aufbauend habe ich UX-Hypothesen formuliert und vollständig farbige Wireframes gestaltet, weil Farbe eine Schlüsselrolle dabei spielt, wie eine Oberfläche Informationen vermittelt. Es handelt sich um ein Konzeptprojekt ohne Verbindung zur Deutschen Bahn.",
+    d_skills: "<strong>Fähigkeiten:</strong> UX-Recherche, Customer Journey Mapping, Hypothesenbildung, Wireframing, visuelle Hierarchie."
   }
 };
 
